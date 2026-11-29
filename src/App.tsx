@@ -1,12 +1,11 @@
-
-import Counter from "./Problems/Counter/counter";
+import Tabs from "./Problems/Tabs/tabs"
 function App() {
   
 
 
   return (
     <>
-      <Counter/>
+      <Tabs/>
     </>
   )
 }
